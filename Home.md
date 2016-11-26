@@ -30,3 +30,5 @@ My plan for the ROV is for ON-BOARD to have:
 * Water leak detection (Save my electronics from getting fried hopefully)
 
 The frame as of now is 1/2" PVC but can make a metal frame at some point.  I don't have the housing figured out for the on-board and am struggling with sending the digital signal down 2 wires of CAT cable and then get the sensor signals back.  Some other thoughts are to send the power down on a separate line which will affect the weight of the tether and overall buoyancy of the ROV.  
+
+As far as coding goes I have experience from college and then have played around with enough that I can read and understand it but need to be careful when writing it as far as need to pay close attention.  I have found some code from similar projects here on GitHub and plan on modifying to match my needs.
